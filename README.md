@@ -1,135 +1,162 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:ff00cc,25:7b2ff7,50:00c6ff,75:7928ca,100:ff0080&text=RUQAYYA%20MAHNOOR&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=✨%20FUTURE%20FULL%20STACK%20DEVELOPER%20✨&descSize=17&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080510,25:240046,60:7B2CBF,85:C77DFF,100:FF69B4&height=230&section=header&text=RUQAYYA%20MAHNOOR&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=ASPIRING%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=900&color=FF66CC&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Ruqayya+Mahnoor+%F0%9F%92%9C;Welcome+to+my+Coding+Universe+%F0%9F%8C%88;Creative+Mind+%7C+Developer+in+Progress;Dreaming+Big+%7C+Coding+Bigger+%E2%9C%A8;Building+My+Future+One+Line+at+a+Time" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Ruqayya+Mahnoor+%F0%9F%92%9C;Welcome+to+my+coding+universe+%E2%9C%A8;Student+%7C+Developer+in+Progress;Learning+Today%2C+Building+Tomorrow;Future+Full+Stack+Developer+%F0%9F%9A%80"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=ff00cc&label=PROFILE+VIEWS"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/HTML-FF5733?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS-264DE4?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Future-Developer-9B59B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HTML5-8A2BE2?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-C77DFF?style=for-the-badge&logo=css3&logoColor=black"/>
+<img src="https://img.shields.io/badge/JavaScript-FF69B4?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub-17121F?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
 ---
 
-<h2 align="center">🌸 ABOUT ME 🌸</h2>
+<h2 align="center">🌷 ABOUT ME</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Student-Bahria%20College-ff69b4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Passion-Coding-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Dream-Full%20Stack-00C6FF?style=flat-square"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380"/>
 
-### 💗 Hello! I'm Ruqayya Mahnoor
+### ✨ Hey! I'm Ruqayya Mahnoor
 
 🎓 Student at Bahria College Khalid
 
-💻 Learning Web Development
+💻 Aspiring Full Stack Developer
 
-🌈 Love creating beautiful digital experiences
+🌸 Passionate about coding and creativity
 
-🚀 Aspiring Full Stack Developer
+🚀 Learning to build beautiful digital experiences
 
-✨ Turning imagination into code!
+💜 Exploring the world of web development
 
 </div>
 
 ---
 
-<h2 align="center">🎨 MY TECH UNIVERSE</h2>
+<h2 align="center">💻 MY TECH STACK</h2>
 
 <div align="center">
+
+### Languages & Tools
 
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
 
 <br/><br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400"/>
+<img src="https://img.shields.io/badge/Currently%20Learning-JavaScript-C77DFF?style=for-the-badge&logo=javascript&logoColor=white"/>
 
 </div>
 
 ---
 
-<h2 align="center">💫 MY DEVELOPER IDENTITY</h2>
+<h2 align="center">✨ MY DEVELOPER IDENTITY</h2>
+
+<div align="center">
 
 ```javascript
 const ruqayyaMahnoor = {
     name: "Ruqayya Mahnoor",
     college: "Bahria College Khalid",
-    role: "Student & Developer",
-    skills: ["HTML", "CSS", "JavaScript"],
-    learning: "Web Development",
+    role: "Student & Aspiring Developer",
+
+    skills: [
+        "HTML",
+        "CSS",
+        "JavaScript"
+    ],
+
+    currentlyLearning: "Web Development",
     dream: "Full Stack Developer",
-    personality: "Creative & Curious",
-    motto: "Create. Code. Conquer. ✨"
+
+    mindset: "Never Stop Learning",
+    motto: "Dream Big. Code Bigger. 💜"
 };
 
-console.log("Welcome to my world! 🌈");
+console.log("Welcome to my world!");
 ```
+
+</div>
 
 ---
 
-<h2 align="center">📊 MY GITHUB WORLD</h2>
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=080510&title_color=C77DFF&icon_color=FF69B4&text_color=FFFFFF"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0D1117"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=midnight-purple&hide_border=true&bg_color=080510&title_color=C77DFF&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0D1117"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=midnight-purple&hide_border=true&background=080510&ring=C77DFF&fire=FF69B4&currStreakLabel=C77DFF"/>
 
 </div>
 
 ---
 
-<h2 align="center">🚀 MY CODING JOURNEY</h2>
+<h2 align="center">🌌 MY CODING JOURNEY</h2>
 
 <div align="center">
 
-| 🌈 Progress | 💻 My Goals |
+| Status | My Learning Goals |
 |:---:|:---|
-| 🟢 Completed | HTML |
-| 🟢 Completed | CSS |
-| 🟡 Learning | JavaScript |
-| 🔵 Upcoming | React |
-| 🟣 Upcoming | Node.js |
-| 💖 Dream Goal | Full Stack Developer |
+| 💜 Completed | HTML |
+| 💜 Completed | CSS |
+| 🌸 Learning | JavaScript |
+| 🌙 Upcoming | React |
+| 🌙 Upcoming | Node.js |
+| ✨ Future Goal | Full Stack Developer |
 
 </div>
 
 ---
 
-<h2 align="center">🌟 CONNECT WITH ME</h2>
+<h2 align="center">🎯 MY GOALS</h2>
+
+<div align="center">
+
+- [x] Learn HTML
+- [x] Learn CSS
+- [ ] Master JavaScript
+- [ ] Learn React
+- [ ] Explore Backend Development
+- [ ] Build Full Stack Projects
+- [ ] Become a Full Stack Developer
+
+</div>
+
+---
+
+<h2 align="center">💌 LET'S CONNECT</h2>
 
 <div align="center">
 
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-18121F?style=for-the-badge&logo=github&logoColor=C77DFF"/>
 </a>
 
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-18121F?style=for-the-badge&logo=linkedin&logoColor=FF69B4"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%96;Keep+Learning+%7C+Keep+Creating+%E2%9C%A8"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=C77DFF&center=true&vCenter=true&width=550&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Let's+build+something+amazing!+%E2%9C%A8;Keep+Learning.+Keep+Growing.+%F0%9F%8C%B8"/>
 
 <br/>
 
-### 💜 DREAM BIG • CODE BIGGER • SHINE BRIGHT 🌈
+### 🖤 DREAM • DESIGN • DEVELOP • REPEAT 💜
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:ff0080,25:7928ca,50:00c6ff,75:ff00cc,100:7b2ff7&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,30:C77DFF,65:4B0082,100:080510&height=140&section=footer&animation=twinkling"/>
 
 </div>
